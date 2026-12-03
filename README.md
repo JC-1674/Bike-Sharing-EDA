@@ -105,6 +105,8 @@ Other weather variables: Humidity and wind speed had relatively weak negative co
 
 These findings describe associations and patterns in the dataset; they do not establish that any individual factor caused changes in rental demand.
 
+This project also ran a regression analysis on the data in R and found that the variables that best predicted the number of bike rentals per day were temperature, humidity, wind speed, season, weather, whether it was a working day or weekend/holiday, and the year.
+
 How to Run
 
 Clone or download this repository.
